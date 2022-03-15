@@ -31,8 +31,12 @@ Application launched on Heroku:
 
 Localhost link:
 http://localhost:3000    -Express Page
+
+
 http://localhost:3000/db -Database page
 
 Heroku Application link:
 https://node-js-express-1.herokuapp.com/  -Express Page
+
+
 https://node-js-express-1.herokuapp.com/db -Heroku deployed database page.
