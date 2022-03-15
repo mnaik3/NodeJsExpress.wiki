@@ -4,7 +4,8 @@ Application Running on webstorm:
 
 Application on localhost: 
 
-<img width="956" alt="3" src="https://user-images.githubusercontent.com/100692886/158349238-6a2d3946-5272-4af8-8eb1-155789043c2e.png">
+<img width="956" alt="10" src="https://user-images.githubusercontent.com/100692886/158351443-857f898f-9321-4541-a03c-fe8ffebba0be.png">
+
 
 
 
