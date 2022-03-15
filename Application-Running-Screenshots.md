@@ -2,7 +2,10 @@ Application on localhost:
 
 <img width="956" alt="3" src="https://user-images.githubusercontent.com/100692886/158349238-6a2d3946-5272-4af8-8eb1-155789043c2e.png">
 
+
+
 <img width="957" alt="4" src="https://user-images.githubusercontent.com/100692886/158349267-774e8f7a-17ab-4d37-b67a-185efeb989e8.png">
+
 
 Localhost link:
 
@@ -15,7 +18,10 @@ Application launched on Heroku:
 
 <img width="957" alt="5" src="https://user-images.githubusercontent.com/100692886/158349334-e7c255b7-e631-453f-ba68-d3b2dff341af.png">
 
+
+
 <img width="965" alt="6" src="https://user-images.githubusercontent.com/100692886/158349347-6b4c4e6a-c494-4620-bbdf-1ab4dfd34e79.png">
+
 
 
 Heroku Application link:
