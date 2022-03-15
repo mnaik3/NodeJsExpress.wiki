@@ -13,7 +13,8 @@ Step 4: Do "npm start". This will run the server locally.
 Application on localhost:
 <img width="956" alt="3" src="https://user-images.githubusercontent.com/100692886/158343349-4407afa6-bd17-4433-a12d-be1e7ec5db49.png">
 
-<img width="957" alt="4" src="https://user-images.githubusercontent.com/100692886/158343577-b4aa9858-fe5b-4c39-96aa-961386e674e7.png">
+<img width="956" alt="10" src="https://user-images.githubusercontent.com/100692886/158352082-23a9ceba-c393-4e37-a783-6544e6f92114.png">
+
 
 Step 5: Push your code to the github repository and make it public.
 
@@ -27,7 +28,7 @@ And Launch the application:
 
 Application launched on Heroku:
 
-<img width="965" alt="6" src="https://user-images.githubusercontent.com/100692886/158344923-520e8231-957c-4b52-ac93-8387b4b3b97b.png">
+<img width="955" alt="11" src="https://user-images.githubusercontent.com/100692886/158352139-73dc960e-6166-40ac-bd0d-a6c60f1d180b.png">
 
 Localhost link:
 
