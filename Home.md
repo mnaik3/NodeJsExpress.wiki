@@ -25,4 +25,14 @@ And Launch the application:
 
 <img width="957" alt="5" src="https://user-images.githubusercontent.com/100692886/158344148-0ed94df4-8050-4e63-abae-81ac2838c69f.png">
 
+Application launched on Heroku:
 
+<img width="965" alt="6" src="https://user-images.githubusercontent.com/100692886/158344923-520e8231-957c-4b52-ac93-8387b4b3b97b.png">
+
+Localhost link:
+http://localhost:3000    -Express Page
+http://localhost:3000/db -Database page
+
+Heroku Application link:
+https://node-js-express-1.herokuapp.com/  -Express Page
+https://node-js-express-1.herokuapp.com/db -Heroku deployed database page.
